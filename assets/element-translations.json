@@ -15,5 +15,25 @@
         "zh": "请在下方输入注册令牌。您可以通过发送消息至 @christopher:crossbach.de 或 info@crossbach.de 来申请令牌。",
         "ko": "아래에 등록 토큰을 입력하세요. @christopher:crossbach.de 또는 info@crossbach.de 으로 메시지를 보내 토큰을 요청할 수 있습니다.",
         "ar": "أدخل رمز التسجيل أدناه. يمكنك طلب رمز عن طريق مراسلة @christopher:crossbach.de أو info@crossbach.de."
+    },
+    "crossbach|welcome_chat_with": {
+        "de": "Chatte mit",
+        "en": "Chat with"
+    },
+    "crossbach|welcome_lang": {
+        "de": "de",
+        "en": "en"
+    },
+    "crossbach|welcome_who_alt": {
+        "de": "Freunden, deiner Familie, Communities",
+        "en": "friends, family, communities"
+    },
+    "crossbach|welcome_how_alt": {
+        "de": "sicher, verschlüsselt, vernetzt",
+        "en": "secure, encrypted, connected"
+    },
+    "crossbach|welcome_token": {
+        "de": "Mit einem Konto auf crossbach.de chattest du mit allen Matrix- und Element-Nutzern, egal auf welchem Server. Für ein neues Konto brauchst du ein Registrierungstoken – frag einfach @christopher:crossbach.de oder schreib an info@crossbach.de.",
+        "en": "An account on crossbach.de lets you chat with every Matrix and Element user, whichever server they are on. New accounts need a registration token – just ask @christopher:crossbach.de or write to info@crossbach.de."
     }
 }
