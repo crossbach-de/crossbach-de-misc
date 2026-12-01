@@ -33,7 +33,7 @@
         "en": "secure, encrypted, connected"
     },
     "crossbach|welcome_token": {
-        "de": "Mit einem Konto auf crossbach.de chattest du mit allen Matrix- und Element-Nutzern, egal auf welchem Server. Für ein neues Konto brauchst du ein Registrierungstoken – frag einfach @christopher:crossbach.de oder schreib an info@crossbach.de.",
-        "en": "An account on crossbach.de lets you chat with every Matrix and Element user, whichever server they are on. New accounts need a registration token – just ask @christopher:crossbach.de or write to info@crossbach.de."
+        "de": "Mit einem Konto auf crossbach.de chattest du mit allen Matrix- und Element-Nutzern, egal auf welchem Server. Für ein neues Konto brauchst du ein Registrierungstoken. Schreib dafür eine E‑Mail an info@crossbach.de oder, falls du schon ein Matrix-Konto hast, eine Nachricht an @christopher:crossbach.de.",
+        "en": "An account on crossbach.de lets you chat with every Matrix and Element user, whichever server they are on. New accounts need a registration token. To get one, email info@crossbach.de or, if you already have a Matrix account, message @christopher:crossbach.de."
     }
 }
